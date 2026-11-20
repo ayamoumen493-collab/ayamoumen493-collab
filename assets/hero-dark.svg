@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Aya Moumen, Bachelor en Science des Données</title>
+  <desc id="d">Bannière de profil avec le nom, la formation à l'ESTK et une carte de code Python résumant le profil.</desc>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#F5A7CF" opacity=".45"/>
+    </pattern>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+    .mono{font-family:Consolas,Menlo,monospace;fill:#FFFFFF}
+    .k{fill:#5B9DF9}
+    .s{fill:#F5A7CF}
+    .in{opacity:0;animation:fadeIn .8s ease-out forwards}
+    .d1{animation-delay:.1s}.d2{animation-delay:.4s}.d3{animation-delay:.9s}.d4{animation-delay:1.4s}.d5{animation-delay:1.9s}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s ease-out .6s forwards}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    .float{animation:float 7s ease-in-out 3s infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    .cur{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){
+      *{animation:none!important}
+      .in{opacity:1}
+      .draw{stroke-dashoffset:0}
+    }
+  </style>
+
+  <rect width="1200" height="420" rx="20" fill="#1F2430"/>
+
+  <!-- formes douces -->
+  <circle cx="1110" cy="70" r="130" fill="#4A36B8" opacity=".55"/>
+  <circle cx="640" cy="410" r="90" fill="#5B9DF9" opacity=".2"/>
+  <rect x="1030" y="320" width="112" height="64" fill="url(#dots)"/>
+
+  <!-- courbe de données -->
+  <path class="draw" pathLength="1" d="M70 395 C 170 345, 250 385, 350 350 S 520 340, 620 372" fill="none" stroke="#5B9DF9" stroke-width="3" stroke-linecap="round"/>
+  <path class="draw" pathLength="1" d="M70 405 C 170 365, 260 400, 360 370 S 530 365, 620 392" fill="none" stroke="#F5A7CF" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- texte -->
+  <g class="in d1">
+    <rect x="70" y="48" width="262" height="36" rx="18" fill="#7C5CFC" opacity=".3"/>
+    <text x="88" y="72" font-size="15" font-weight="700" letter-spacing="2" fill="#F5A7CF">DATA SCIENCE STUDENT</text>
+  </g>
+  <text class="in d2" x="70" y="165" font-size="80" font-weight="800" fill="#FFFFFF"><tspan fill="#F5A7CF">Aya</tspan> <tspan>Moumen</tspan></text>
+  <text class="in d3" x="70" y="215" font-size="28" font-weight="600" fill="#FFFFFF" fill-opacity=".88">Bachelor en Science des Données · ESTK</text>
+  <g class="in d4">
+    <text x="70" y="268" font-size="22" fill="#FFFFFF" fill-opacity=".75">Je transforme des données en analyses,</text>
+    <text x="70" y="302" font-size="22" fill="#FFFFFF" fill-opacity=".75">en modèles et en tableaux de bord utiles.</text>
+  </g>
+
+  <!-- carte de code : position fixe à l'extérieur, animations à l'intérieur -->
+  <g transform="translate(680 75)">
+    <g class="in d5">
+      <g class="float">
+        <rect x="6" y="8" width="470" height="270" rx="16" fill="#000000" opacity=".3"/>
+        <rect width="470" height="270" rx="16" fill="#1F2430" stroke="#7C5CFC" stroke-opacity=".7"/>
+        <rect width="470" height="270" rx="16" fill="#FFFFFF" opacity=".05"/>
+        <circle cx="28" cy="28" r="6" fill="#F5A7CF"/>
+        <circle cx="50" cy="28" r="6" fill="#5B9DF9"/>
+        <circle cx="72" cy="28" r="6" fill="#7C5CFC"/>
+        <text class="mono" x="100" y="33" font-size="13" fill-opacity=".6">profil.py</text>
+        <line x1="0" y1="52" x2="470" y2="52" stroke="#FFFFFF" stroke-opacity=".15"/>
+        <text class="mono" x="22" y="84" font-size="14">aya = {</text>
+        <text class="mono" x="56" y="114" font-size="14"><tspan class="k">"role"</tspan>: <tspan class="s">"Data Science Student"</tspan>,</text>
+        <text class="mono" x="56" y="144" font-size="14"><tspan class="k">"focus"</tspan>: [<tspan class="s">"Machine Learning"</tspan>, <tspan class="s">"Big Data"</tspan>, <tspan class="s">"BI"</tspan>],</text>
+        <text class="mono" x="56" y="174" font-size="14"><tspan class="k">"stack"</tspan>: [<tspan class="s">"Python"</tspan>, <tspan class="s">"SQL"</tspan>, <tspan class="s">"Power BI"</tspan>],</text>
+        <text class="mono" x="56" y="204" font-size="14"><tspan class="k">"also"</tspan>: [<tspan class="s">"React"</tspan>, <tspan class="s">"Vue.js"</tspan>]</text>
+        <text class="mono" x="22" y="234" font-size="14">}</text>
+        <rect class="cur" x="36" y="221" width="8" height="16" fill="#F5A7CF"/>
+      </g>
+    </g>
+  </g>
+</svg>
