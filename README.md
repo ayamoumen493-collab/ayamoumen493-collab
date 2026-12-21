@@ -12,7 +12,7 @@ I'm a **Data Science student** at the Higher School of Technology of El Kelaa de
 I like building **complete data pipelines**: collecting raw data, cleaning it at scale, modeling it, and turning it into dashboards people can use.
 
 - 🔭 Recently built two end-to-end **Big Data platforms** with Spark, Kafka, Hadoop and Cassandra
-- 🤖 Built an **AI virtual assistant** during my internship at **OCP Group**
+- 🤖 Built an **AI chatbot for maintenance technicians** during my internship at **OCP Group**
 - 🎯 Looking for a **3-month internship** in Data Science, Data Engineering or AI
 
 ## 🚀 Featured projects
@@ -37,6 +37,14 @@ I like building **complete data pipelines**: collecting raw data, cleaning it at
 </table>
 
 <sub>🔒 These repositories are private (academic and internship work). Code and documentation are available on request.</sub>
+
+<details>
+<summary><b>📸 Screenshots: OCP Laverie Assistant</b></summary>
+<br>
+<img src="assets/screenshots/home.png" alt="Home page of the OCP Laverie Assistant" width="100%">
+<br><br>
+<img src="assets/screenshots/conversation.png" alt="Conversation with the OCP Laverie Assistant" width="100%">
+</details>
 
 ## 🛠️ Tech stack
 
@@ -93,8 +101,8 @@ I like building **complete data pipelines**: collecting raw data, cleaning it at
 
 ## 💼 Experience
 
-**AI Intern · OCP Group, Benguerir** — *July – August 2025*<br>
-Built *OCP Laverie Assistant*, an AI virtual assistant for the site's laundry service (Next.js, Llama 3.1, Groq).
+**Intern · OCP Group, Benguerir — IROC team (Integrated Remote Operation Center)** — *Summer 2025*<br>
+Built *OCP Laverie Assistant*, an AI chatbot that helps laundry technicians find technical information and fixes during breakdowns, based on the site's official manuals and procedures (Next.js, React, Llama 3.1, Groq).
 
 **Team Leader & Communication · Jeunes Leaders Marocains (JLM), ESTK** — *Volunteer*<br>
 Lead a student team and manage the club's communication.
